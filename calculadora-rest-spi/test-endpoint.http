@@ -1,0 +1,48 @@
+### ========================================
+### CALCULADORA REST API - Testes
+### ========================================
+
+### ----- ADICAO -----
+### Adicao via GET
+GET http://localhost:8080/api/calculadora/adicao?a=10&b=5
+### Adicao via POST
+POST http://localhost:8080/api/calculadora/adicao
+Content-Type: application/json
+{"a": 15, "b": 25}
+
+### ----- SUBTRACAO -----
+### Subtracao via GET
+GET http://localhost:8080/api/calculadora/subtracao?a=20&b=7
+### Subtracao via POST
+POST http://localhost:8080/api/calculadora/subtracao
+Content-Type: application/json
+{"a": 100, "b": 37}
+
+### ----- MULTIPLICACAO -----
+### Multiplicacao via GET
+GET http://localhost:8080/api/calculadora/multiplicacao?a=6&b=8
+### Multiplicacao via POST
+POST http://localhost:8080/api/calculadora/multiplicacao
+Content-Type: application/json
+{"a": 12, "b": 5}
+
+### ----- DIVISAO -----
+### Divisao via GET
+GET http://localhost:8080/api/calculadora/divisao?a=100&b=4
+### Divisao via POST
+POST http://localhost:8080/api/calculadora/divisao
+Content-Type: application/json
+{"a": 50, "b": 8}
+
+### Divisao por zero (deve retornar HTTP 400)
+POST http://localhost:8080/api/calculadora/divisao
+Content-Type: application/json
+{"a": 10, "b": 0}
+
+### ----- EXPONENCIACAO -----
+### Exponenciacao via GET (2^10 = 1024)
+GET http://localhost:8080/api/calculadora/exponenciacao?a=2&b=10
+### Exponenciacao via POST (3^4 = 81)
+POST http://localhost:8080/api/calculadora/exponenciacao
+Content-Type: application/json
+{"a": 3, "b": 4}
